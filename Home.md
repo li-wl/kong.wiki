@@ -1,1 +1,1 @@
-Welcome to the kong wiki!
+Welcome to the Api Gateway wiki!
